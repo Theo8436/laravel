@@ -75,7 +75,7 @@
                         <p>Ajude a expandir nossa biblioteca científica!</p>
                     </div>
                 </div>
-                <a href="{{ route('doacao') }}" class="bc-donate-btn">Quero Doar</a>
+                <a href="{{ route('aluno.doacao') }}" class="bc-donate-btn">Quero Doar</a>
             </section>
 
             <section class="bc-books" id="bcListaLivros" aria-label="Acervo de livros">

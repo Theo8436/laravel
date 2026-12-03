@@ -101,10 +101,10 @@
 
                     <div class="cadastro-botoes">
 
-                        <a href="{{ route('escolha') }}" class="btn-voltar">
-                            <i class="bi bi-arrow-left"></i>
-                            Voltar
-                        </a>
+                  <a href="javascript:history.back()" class="btn-voltar">
+                        <i class="bi bi-arrow-left"></i>
+                         Voltar
+                     </a>
 
                         <button type="submit" class="btn-cadastrar">
                             <i class="bi bi-box-arrow-in-right"></i>

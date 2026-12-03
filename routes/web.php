@@ -21,6 +21,7 @@ use App\Http\Controllers\GaleriaController;
 use App\Http\Controllers\Professor;
 use App\Http\Controllers\Principal;
 use App\Http\Controllers\SolicitacaoEmprestimoController;
+use App\Http\Controllers\DoacaoAluno;
 
 
 // ROTAS PÚBLICAS
@@ -106,6 +107,9 @@ Route::post('/aluno/logout', [LoginAlunoController::class, 'logout'])
 
 Route::post('/aluno/adicionar', [LoginAlunoController::class, 'adicionar'])
     ->name('aluno.adicionar');
+
+   Route::get('/aluno/doacao', [DoacaoAluno::class, 'doacao'])
+    ->name('aluno.doacao'); 
 
 
 // ROTAS PÚBLICAS - ÁREA DO ALUNO
