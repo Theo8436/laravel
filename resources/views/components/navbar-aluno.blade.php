@@ -80,15 +80,15 @@
 
             <span class="nav-divider"></span>
 
-            <!-- MINHA ÁREA -->
+                 <!-- MINHA ÁREA -->
             <a
-                href="{{ route('aluno.inicio') }}"
+                href="{{ route('aluno.logado') }}"
                 class="nav-link nav-aluno-area"
             >
                 <i class="fa-solid fa-user"></i>
                 Minha Área
             </a>
-
+            
             <span class="nav-divider"></span>
 
             <!-- SAIR -->

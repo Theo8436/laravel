@@ -17,6 +17,42 @@
 
     <link rel="stylesheet" href="{{ asset('css/inicio.css') }}">
     <link rel="stylesheet" href="{{ asset('css/area-professor.css') }}">
+<style>
+        
+        nav svg,
+        .pagination svg,
+        svg.w-5, svg.h-5 {
+            width: 16px !important;
+            height: 16px !important;
+            max-width: 16px !important;
+            max-height: 16px !important;
+            display: inline-block !important;
+            vertical-align: middle !important;
+        }
+
+      
+        nav [class*="hidden"] {
+            display: inline-block !important;
+        }
+
+     
+        .calendario-header button {
+            width: 36px !important;
+            height: 36px !important;
+            padding: 0 !important;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            border-radius: 50%;
+        }
+
+        .calendario-header button i,
+        .calendario-header button svg {
+            font-size: 14px !important;
+            width: 14px !important;
+            height: 14px !important;
+        }
+    </style>
 </head>
 
 <body>
